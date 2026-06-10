@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Patient Management & Administrator Platform",
+  "description": "A comprehensive hospital dashboard and clinical care platform featuring real-time volunteer tracking, appointment scheduling, electronic health records (EHR), prescription management, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
