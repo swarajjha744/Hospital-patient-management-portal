@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Sanitas Care NGO Medical Portal
 
-# Run and deploy your AI Studio app
+🛠️ Tech Stack:-
+Frontend: React 18, Vite, TypeScript, Tailwind CSS, Lucide icons, Motion (for page animations, transitions, and dynamic micro-interactions).
+Backend: Express (Node.js) custom application server binding securely on port 3000.
+Database & Persistence: Lightweight Node filesystem JSON state store (db.json) ensuring robust offline-safe session tracking of real-time EHRs, appointment structures, NGO donation submissions, user identities, and audit trail logs.
+Build Systems: Bundled with Esbuild (CJS output compilation pipeline) and tested under Strict TypeScript typechecks.
 
-This contains everything you need to run your app locally.
+🧠 AI Core Concept (The AI Idea):-
+Sanitas Care features an integrated AI Clinical Support Agent powered by Google Gemini. The agent operates securely on the server-side to hide administrative tokens of the NGO, providing crucial services to both staff and patients:
+Interactive Patient Copilot: Demystifies complex EHR metadata, translates difficult prescription medical jargon (e.g., explaining why a patient was prescribed Ramipril or Simvastatin), and provides supportive lifestyle recommendations.
+Clinical Summarization: Accelerates volunteer clinician tasks by transforming loose notes into structured medical intakes.
+Emergency Support Routing: Identifies severe medical queries through intelligent parsing and visually guides patients to dial physical emergency services when dangerous symptoms are detected.
 
-View your app in AI Studio: https://ai.studio/apps/9737b2a4-7daf-4649-8154-45b3c667941e
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+🌍 NGO Use-Case & Social Impact:-
+Underprivileged communities and rural clinics often suffer from high operational burdens, fragmented healthcare logs, and a severe shortage of permanent staff. Sanitas Care solves this by providing a unified, low-overhead hub that bridges multiple clinical functions:
+Autonomous Patient Enrollments & Identity: Individuals can register themselves into the patient portal securely, review their personal diagnoses, consult the AI triage assistant, and see prescription histories.
+Volunteer Operations Coordination: Dedicated views for Super Administrators, attending volunteer doctors (MD Clinicians), and Volunteer Coordinators to coordinate patient triage queues.
+NGO Donation & Resource Inflow: Public-facing submission pipelines allow global philanthropists and external volunteers to submit resource aid, medicine boxes, and help schedules, which are routed to the central administrator ledger.
+Compliance & Auditing: Continuous cryptographic-masking of patient details and a public audit logger guarantee compliance and prevent system leaks across volunteer hand-offs.
